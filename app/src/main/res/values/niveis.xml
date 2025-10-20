@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="niveis">
+        <item> Sedentário </item>
+        <item> Levemente Ativo </item>
+        <item> Moderadamente Ativo </item>
+        <item> Altamente Ativo </item>
+        <item> Extremamente Ativo </item>
+    </string-array>
+
+</resources>
